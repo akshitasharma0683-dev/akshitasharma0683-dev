@@ -10,6 +10,7 @@
   <img src="https://img.shields.io/badge/Open_to_work-Java_%7C_Full--Stack-brightgreen?style=for-the-badge" />
   <a href="mailto:akshitasharma0683@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/akshita-sharma-188773219/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" /></a>
+  <a href="https://akshitasharma0683-dev.github.io/Akshita_Sharma_Portfolio_website/"><img src="https://img.shields.io/badge/Portfolio-View-7C3AED?style=for-the-badge" /></a>
 </p>
 
 ---
@@ -20,22 +21,26 @@ I'm a Java and full-stack developer who likes the parts of an app users never se
 
 I spent about a year maintaining publishing websites, then moved into Java and worked on Spring Boot APIs at Ypsilon IT Solutions. I've also built my own projects end to end, from PDF generation to JWT security to Docker deployment. I'm now looking for my first full-time role.
 
-**📍 Based in:** Indore, India · open to relocating to Pune or Bengaluru, and to remote roles
-**📬 Reach me:** akshitasharma0683@gmail.com · [LinkedIn](https://www.linkedin.com/in/akshita-sharma-188773219/) · [Portfolio](https://akshitasharma.dev)
+**📍 Based in:** Indore, India · open to relocating to Pune or Bengaluru, and to remote roles · available to join immediately
+**📬 Reach me:** akshitasharma0683@gmail.com · [LinkedIn](https://www.linkedin.com/in/akshita-sharma-188773219/) · [Portfolio](https://akshitasharma0683-dev.github.io/Akshita_Sharma_Portfolio_website/)
 
 ---
 
 ## 💼 Experience
 
 **Full Stack Java Intern · Ypsilon IT Solutions** *(Sep 2025 – Jun 2026)*
-- Built and deployed REST APIs with Spring Boot and Hibernate/JPA, covering CRUD operations across relational databases.
-- Improved search and data retrieval on a high-traffic operational insights platform by optimizing queries and adding custom filtering.
-- Wrote unit and integration tests with JUnit and Mockito, and took part in peer code reviews.
+- Developed and deployed RESTful APIs using Java (Spring Boot) and ORM tools (Hibernate/JPA) to enable efficient data access
+and robust CRUD operations across relational databases.
+- Enhanced search and data retrieval performance by optimizing queries and integrating custom filtering mechanisms within a
+high-traffic operational insights platform.
+- Maintained high code quality through peer code reviews, adherence to clean code principles, and implementation of comprehensive
+- unit and integration tests using JUnit and Mockito.
 
 **Web Application Developer · Granthaalayah Publications and Printers** *(Jun 2024 – Aug 2025)*
-- Built and maintained a 25-page WordPress site, and fixed performance issues using PageSpeed Insights, PHP/JS fixes, and plugin configuration.
-- Managed and customized approximately 8 Open Journal Systems (OJS) publication sites, troubleshooting workflows, integrations, and configuration problems.
-- Set up and maintained 50+ automated email workflows (registration, manuscript submission, reviewer notifications, reminders, plagiarism reports, editorial assignments).
+- Built a 25-page WordPress site and improved its speed using Google PageSpeed Insights, PHP/JavaScript fixes and plugin configuration.
+- Supported approximately 8 live Open Journal Systems (OJS) journal websites, diagnosing workflow and configuration problems.
+- Built and maintained 50+ automated email workflows (registration, manuscript submission, reviewer notifications, editorial assignments).
+- Developed 2 research-support websites with a senior developer, for plagiarism checking and manuscript eligibility checks.
 
 ---
 
@@ -46,19 +51,20 @@ I spent about a year maintaining publishing websites, then moved into Java and w
     <td width="50%" valign="top">
       <h3>📜 Smoly</h3>
       <img src="https://raw.githubusercontent.com/akshitasharma0683-dev/Akshita_Sharma_Portfolio_website/main/assets/portfolioimage/smoly2.PNG" alt="Smoly screenshot" />
-      <p><b>Certificate automation with QR verification.</b> I built it after seeing how much manual work certificate generation took at my previous job. It turns form inputs or a CSV into downloadable PDF certificates, each with a QR code anyone can scan to verify it.</p>
+      <p><b>Certificate automation with QR verification.</b> I built it to replace a manual workflow that handled roughly 300 certificates a month. It turns form inputs into downloadable PDF certificates, each with a QR code anyone can scan to verify it.</p>
       <ul>
         <li>JWT auth with Spring Security</li>
         <li>PDF generation with Apache PDFBox, QR codes with ZXing</li>
         <li>PostgreSQL persistence via JPA/Hibernate</li>
         <li>Dockerized and deployed</li>
       </ul>
-      <p><code>Java 17</code> <code>Spring Boot</code> <code>PostgreSQL</code> <code>Docker</code></p>
+      <p><code>Java 21</code> <code>Spring Boot</code> <code>PostgreSQL</code> <code>Docker</code></p>
       <a href="https://smoly.onrender.com/">Live demo</a> · <a href="https://github.com/akshitasharma0683-dev/smoly">Code</a>
       <br/><sub>Free hosting, so the first load can take about a minute to wake up.</sub>
     </td>
     <td width="50%" valign="top">
       <h3>💸 ExpenseFlow</h3>
+      <img src="https://raw.githubusercontent.com/akshitasharma0683-dev/Akshita_Sharma_Portfolio_website/main/assets/portfolioimage/expense.PNG" alt="ExpenseFlow API tested in Postman" />
       <p><b>A secure personal finance backend.</b> Tracks expenses and income by category, and returns analytics such as weekly and monthly spending, balance, and recent transactions.</p>
       <ul>
         <li>JWT, BCrypt, stateless security, request validation</li>
@@ -66,7 +72,7 @@ I spent about a year maintaining publishing websites, then moved into Java and w
         <li>Analytics computed with database-level JPA aggregation queries</li>
         <li>Tested with JUnit 5 and Mockito</li>
       </ul>
-      <p><code>Java 17</code> <code>Spring Boot</code> <code>PostgreSQL</code> <code>JUnit 5</code></p>
+      <p><code>Java 21</code> <code>Spring Boot</code> <code>PostgreSQL</code> <code>JUnit 5</code></p>
       <a href="https://github.com/akshitasharma0683-dev/paisalekha">Code</a>
     </td>
   </tr>
@@ -74,12 +80,23 @@ I spent about a year maintaining publishing websites, then moved into Java and w
 
 <table>
   <tr>
-    <td width="30%">
-      <img src="https://raw.githubusercontent.com/akshitasharma0683-dev/Akshita_Sharma_Portfolio_website/main/assets/portfolioimage/yagyasena.png" alt="Yagyasenna screenshot" />
+    <td width="50%" valign="top">
+      <h3>🧭 Yagyasena: journey and SOS backend</h3>
+      <p><b>A REST backend for journey tracking and emergency SOS.</b> Users record journeys and GPS history, keep emergency contacts, and trigger SOS events that are never lost, even if the journey is deleted.</p>
+      <ul>
+        <li>Business rules in the service layer: one active journey per user, GPS updates only on active journeys</li>
+        <li>Append-only location history, so each journey keeps a real trail</li>
+        <li>SOS records survive journey deletion, handled in one transaction</li>
+        <li>Ownership checks and centralized exception handling</li>
+        <li>Spring Security and JWT: in progress</li>
+      </ul>
+      <p><code>Java 21</code> <code>Spring Boot</code> <code>PostgreSQL</code> <code>Hibernate</code></p>
+      <a href="https://github.com/akshitasharma0683-dev/yagyasena">Code</a>
     </td>
-    <td valign="top">
-      <h3>🛡️ Yagyasenna</h3>
-      <p>A women's safety web app with SOS assistance, trusted contacts, a journey mode, a safety journal, and live maps.</p>
+    <td width="50%" valign="top">
+      <h3>🛡️ Yagyasenna: safety web app</h3>
+      <img src="https://raw.githubusercontent.com/akshitasharma0683-dev/Akshita_Sharma_Portfolio_website/main/assets/portfolioimage/yagyasena.png" alt="Yagyasenna screenshot" />
+      <p>The frontend prototype: SOS assistance, trusted contacts, a journey mode, a safety journal, and live maps. It runs entirely in the browser.</p>
       <p><code>JavaScript</code> <code>Leaflet.js</code> <code>Geolocation API</code></p>
       <a href="https://akshitasharma0683-dev.github.io/yagyasenna/">Live demo</a> · <a href="https://github.com/akshitasharma0683-dev/yagyasenna">Code</a>
     </td>
@@ -92,7 +109,7 @@ I spent about a year maintaining publishing websites, then moved into Java and w
 
 ```mermaid
 flowchart LR
-    U[User] -->|form or CSV| API[Spring Boot REST API]
+    U[User] -->|form| API[Spring Boot REST API]
     API --> Sec[Spring Security + JWT]
     API --> PDF[PDFBox: certificate PDF]
     API --> QR[ZXing: QR code]
@@ -109,7 +126,7 @@ flowchart LR
 </p>
 <p align="center"><sub>Also used on projects:</sub> <img src="https://skillicons.dev/icons?i=mysql,react,js,html,css&theme=dark" height="24" /></p>
 
-**Day to day:** Java 17 · Spring Boot · Spring Security (JWT) · Hibernate/JPA · PostgreSQL · REST APIs
+**Day to day:** Java 21 · Spring Boot · Spring Security (JWT) · Hibernate/JPA · PostgreSQL · REST APIs
 **Comfortable with:** JUnit 5 · Mockito · Postman · Docker · Git · Maven
 **Also:** React · MySQL · JavaScript · HTML/CSS
 
@@ -117,9 +134,9 @@ flowchart LR
 
 ## 📚 What I'm working on right now
 
+- Adding Spring Security and JWT authentication to Yagyasena
 - Building a React frontend for ExpenseFlow
-- Deploying and containerizing my projects, and learning CI/CD
-- Adding API documentation and more tests to my existing projects
+- Learning CI/CD, and adding API documentation and more tests to my projects
 
 ---
 
