@@ -62,18 +62,18 @@ high-traffic operational insights platform.
       <a href="https://smoly.onrender.com/">Live demo</a> · <a href="https://github.com/akshitasharma0683-dev/smoly">Code</a>
       <br/><sub>Free hosting, so the first load can take about a minute to wake up.</sub>
     </td>
-    <td width="50%" valign="top">
-      <h3>💸 ExpenseFlow</h3>
-      <img src="https://raw.githubusercontent.com/akshitasharma0683-dev/Akshita_Sharma_Portfolio_website/main/assets/portfolioimage/expense.PNG" alt="ExpenseFlow API tested in Postman" />
-      <p><b>A secure personal finance backend.</b> Tracks expenses and income by category, and returns analytics such as weekly and monthly spending, balance, and recent transactions.</p>
+        <td width="50%" valign="top">
+      <h3>💰 PaisaLekha: full-stack finance app</h3>
+      <img src="https://raw.githubusercontent.com/akshitasharma0683-dev/paisalekha-frontend/main/docs/screenshots/dashboard.PNG" alt="PaisaLekha dashboard" />
+      <p><b>A secure personal finance app.</b> A Spring Boot API with JWT security and a React frontend. Track income and expenses by category and see your balance on a dashboard.</p>
       <ul>
-        <li>JWT, BCrypt, stateless security, request validation</li>
-        <li>Each user can only access their own records (ownership checked against the authenticated user)</li>
-        <li>Analytics computed with database-level JPA aggregation queries</li>
-        <li>Tested with JUnit 5 and Mockito</li>
+        <li>JWT, BCrypt, and per-user data isolation (ownership checked against the authenticated user)</li>
+        <li>Dashboard API with income, expense and balance totals</li>
+        <li>React (Vite) frontend: login, dashboard, income, expenses, categories</li>
+        <li>Swagger docs and JUnit 5 tests for calculations and validation</li>
       </ul>
-      <p><code>Java 21</code> <code>Spring Boot</code> <code>PostgreSQL</code> <code>JUnit 5</code></p>
-      <a href="https://github.com/akshitasharma0683-dev/paisalekha">Code</a>
+      <p><code>Java 21</code> <code>Spring Boot</code> <code>PostgreSQL</code> <code>React</code></p>
+      <a href="https://github.com/akshitasharma0683-dev/paisalekha">Backend</a> · <a href="https://github.com/akshitasharma0683-dev/paisalekha-frontend">Frontend</a>
     </td>
   </tr>
 </table>
